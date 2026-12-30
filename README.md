@@ -6,9 +6,9 @@ I enjoy building full-stack and mobile applications, and working in agile teams 
 
 ### 🛠️ Tech
 
-**Languages:** Dart · TypeScript · Python · JavaScript · C# · C++ · C · SQL
-**Frameworks & engines:** Flutter · Django · Django REST Framework · React · Unity
-**Tools:** Git · GitHub Actions · Docker · Firebase · PostgreSQL · OpenAPI / Swagger
+- **Languages:** Dart · TypeScript · Python · JavaScript · C# · C++ · C · SQL
+- **Frameworks & engines:** Flutter · Django · Django REST Framework · React · Unity
+- **Tools:** Git · GitHub Actions · Docker · Firebase · PostgreSQL · OpenAPI / Swagger
 
 ### 🚀 Projects
 
