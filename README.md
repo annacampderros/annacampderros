@@ -25,7 +25,7 @@ Web Application Architecture (ASW) · Scrum, 3 sprints · team of 4
 
 - Designed the API key authentication and built the core REST endpoints (issue CRUD, bulk insert, user profiles), documented with OpenAPI/Swagger.
 - Developed the issue list, search, filters and user profile in both the Django web app and the React client.
-<!--
+
 **[StarFox](https://github.com/Andreu-Caro/StarFox)** – 3D rail shooter inspired by *Star Fox 64*, built with Unity (C#).
 Video Games (VJ) · team of 2
 
@@ -40,7 +40,7 @@ Video Games (VJ) · team of 2
 - Designed and built the maps for all 5 levels.
 - Implemented the power-ups and their effects.
 - Built the HUD and visual effects, including the transition screens between levels.
--->
+
 ### 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/anna-campderrós-gallardo-6716a2175) · annacampde5@gmail.com
