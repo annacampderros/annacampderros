@@ -43,5 +43,5 @@ Video Games (VJ) · team of 2
 -->
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/anna-campderrós-gallardo-6716a2175) · [annacampde5@gmail.com]
+[LinkedIn](https://www.linkedin.com/in/anna-campderrós-gallardo-6716a2175) · annacampde5@gmail.com
 
